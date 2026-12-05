@@ -1,7 +1,7 @@
 ## Team Name: 
 The Kings
 ## Team Members: 
-Abduallah Baled (abb302@pitt.edu) & Maanukh Chadha
+Abduallah Baled (abb302@pitt.edu) & Maanukh Chadha (Msc191@pitt.edu)
 ## Individual Analysis Notebooks:
 Abduallah Baled: playground and trees; Maanukh Chadha: Public Artworks
 ## Canvas Group Number:
